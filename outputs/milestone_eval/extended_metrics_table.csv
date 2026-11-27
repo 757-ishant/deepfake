@@ -1,0 +1,5 @@
+,Accuracy (%),Balanced Acc (%),Macro Precision,Macro Recall,Macro F1,ROC-AUC,PR-AUC
+Visual-Only (EfficientNet-B0),99.69,99.67,0.997,0.9967,0.9968,1.0,1.0
+Audio-Only (Wav2Vec2 + ASP),95.28,95.12,0.9566,0.9512,0.9525,0.9867,0.9837
+Late Fusion (Calibrated Logits),100.0,100.0,1.0,1.0,1.0,1.0,1.0
+Feature-Level Fusion (MLP),100.0,100.0,1.0,1.0,1.0,1.0,1.0

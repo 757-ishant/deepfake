@@ -1,0 +1,7 @@
+,Value
+Visual Checkpoint (MB),15.6
+Audio Checkpoint (MB),364.99
+Fusion MLP Checkpoint (MB),4.28
+Visual + Grad-CAM Latency (ms),601.1
+Audio + Attribution Latency (ms),1477.2
+Total End-to-End Latency (ms),2078.3
