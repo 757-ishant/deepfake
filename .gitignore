@@ -1,0 +1,41 @@
+# Virtual environments
+gpu_env/
+venv/
+.venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Raw dataset media & large extracted feature tensors (too large for Git)
+data/raw_videos/
+data/audio_wav/
+data/embeddings/
+*.mp4
+*.wav
+*.flac
+*.parquet
+
+# Trained model weights (share via Google Drive / Hugging Face / Git LFS)
+models/*.pt
+models/*.pth
+models/*.onnx
+
+# Generated test outputs & temp files
+outputs/
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE / OS files
+.vscode/
+.idea/
+
+# Keep deterministic split file tracked in Git!
+!data/splits.csv
+
+.env
